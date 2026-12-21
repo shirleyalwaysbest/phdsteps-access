@@ -8,7 +8,7 @@
 body{background:#fafafe}a{text-decoration:none}.action{display:inline-block;border-radius:12px;padding:13px 20px;font-weight:bold}.hero{padding:55px 4%}.hero h1{font-size:clamp(32px,4vw,51px);line-height:1.3;margin:15px 0}.hero p{font-size:16px;max-width:360px}.feature{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:15px}.feature h2{margin:10px 0}.feature p,details p{font-size:15px;line-height:1.85}summary{cursor:pointer;font-weight:600;padding:13px 0}details{border-bottom:1px solid #eeeef7}details:last-child{border:0}footer{padding-bottom:32px} @media(max-width:760px){.feature{display:block}.bar{flex-wrap:nowrap}.brand{font-size:19px;gap:6px}.hero{padding:25px 19px 141px}.hero .copy{width:100%}.hero p{font-size:14px}.hero svg{height:140px}.action{padding:10px 14px}}
 .metrics3 label,.results>*{min-width:0}select{max-width:100%}
 </style>
-<header><div class=bar><div class=brand><svg width="36" height="36" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#6550da"/><path fill="white" d="M31 8 24 24 9 32 16 16Z"/><circle cx="20" cy="20" r="3" fill="#6550da"/></svg>PhDSteps</div><a class="action soft" href="https://phdsteps.phdguide.workers.dev/">主站登录</a></div></header><div style="width:92%;max-width:1140px;margin:12px auto;color:#485475">公开查询备用入口 · 无需登录，收藏与主站分开保存。<br>QS 2026 院校索引 · 学校入口不代表全部专业已核实。评估资料仅保存在当前浏览器。　<a href="https://phdsteps.phdguide.workers.dev/plan">主站博士规划 →</a></div><style>
+<header><div class=bar><div class=brand><svg width="36" height="36" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#6550da"/><path fill="white" d="M31 8 24 24 9 32 16 16Z"/><circle cx="20" cy="20" r="3" fill="#6550da"/></svg>PhDSteps</div><button id="communityOpen" class="primary" style="padding:10px 12px;font-size:14px;white-space:nowrap">登录 · 论坛</button></div></header><div style="width:92%;max-width:1140px;margin:12px auto;color:#485475">项目查询无需登录。论坛与主站共用账号和帖子，选校收藏保存在本浏览器。<br>QS 2026 院校索引 · 学校入口不代表全部专业已核实。评估资料仅保存在当前浏览器。　<a href="https://phdsteps.phdguide.workers.dev/plan">主站博士规划 →</a></div><style>
 main{max-width:1040px}.box{background:linear-gradient(115deg,#eeebff,#e2e7ff);padding:26px;border-radius:20px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:9px;margin-top:16px} .filters input,.filters select{background:white;margin:0;min-width:0}.r{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:14px 0}.results{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.card{margin:0;min-width:0}.card h2{font-size:21px}.card p{line-height:1.85}.card b{display:block;margin-top:12px}.card a{display:inline-block;margin:6px 16px 6px 0}.card details{border-top:1px solid #ededf6;margin-top:10px}.card label{display:block}.card textarea{width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid #ccc}.row{flex-wrap:wrap}.danger{background:#f5e8ec;color:#904357}footer{margin:20px auto}.tag{letter-spacing:0}.pill{display:inline-block;margin:6px 0}.card input[type=checkbox]{vertical-align:middle}.saved{color:#247963;background:#e0f8f0}
 @media(max-width:760px){.results{grid-template-columns:1fr}.box{padding:16px}.filters{grid-template-columns:1fr 1fr}.filters input{grid-column:span 2}.card{padding:17px}.r button{padding:8px}.filters select{font-size:13px;padding:10px 4px}}
 .metrics3 label,.results>*{min-width:0}select{max-width:100%}
@@ -56,7 +56,7 @@ main{max-width:1040px}.box{background:linear-gradient(115deg,#eeebff,#e2e7ff);pa
 <div class=r><button id=all>全部项目</button><button id=chosen>我的意向</button><button id=reset class=link>重置筛选</button><label><input id=hide type=checkbox> 隐藏已截止</label><small id=count aria-live=polite></small></div>
 <div id=list class=results></div>
 </section><footer>独立信息整理，非学校招生网站。日期按设备时间判断，项目和资助均以校方最新公告为准。<br>意向、清单和备注只保存在此浏览器，使用共享设备时请勿填写个人隐私。</footer></main>
-<script>
+<script>window.__initialCommunity=location.hash==="#community";
 const usm='https://admission.usm.my/',exp='https://experts.usm.my/',aid='https://ips.usm.my/index.php/financial-assistances-v2',ox='https://www.ox.ac.uk/admissions/graduate/courses/dphil-education',biz='https://www.sbs.ox.ac.uk/programmes/degrees/dphil-management'
 const schools=[
 ['马来西亚','马来西亚理科大学 USM','Universiti Sains Malaysia','并列 134','universiti-sains-malaysia-usm'],
@@ -78,7 +78,7 @@ extra('utm-p',4,'研究','PhD · 校级一般条件','通用入学路径，具�
 extra('upm-e',5,'教育','教育研究学院 PhD','2025/26 手册 · 历史参考','相关领域硕士，或优秀本科 CGPA 至少 3.750 或同等一等学位并通过严格内部评估。','见手册第 15 页，注意非教育背景的先修课与适用例外。当前批次需复核。','https://educ.upm.edu.my/upload/dokumen/20260306160119maznew_Postgraduate_Handbook_Semester_1_2025_2026_4_edited_16102025_%281%29_terkini_6.3.26.pdf#page=15'))
 
 if(location.protocol==='file:'){
- document.querySelector('header a').href='https://phdsteps.phdguide.workers.dev/'
+ document.getElementById('communityOpen').hidden=true
  document.getElementById('download').replaceWith('离线快照 · 查看学校官网需联网')
 }
 function storageProblem(){document.getElementById('storageNote').textContent='浏览器限制存储，收藏和评估可能无法保留。'}
@@ -4101,4 +4101,41 @@ el('resetCat').onclick=()=>{for(let id of ['term','university','discipline'])el(
 pickChange();tabA(panels.includes(location.hash.slice(1))?panels.indexOf(location.hash.slice(1)):4)
 
 el('loading').hidden=true
+</script><style>
+#communityLayer{position:fixed;inset:0;background:white;z-index:99999;height:100vh;height:100dvh;display:flex;flex-direction:column}
+#communityLayer[hidden],#communityWait[hidden]{display:none!important}
+#communityLayer>div{display:flex;align-items:center;justify-content:space-between;padding:8px 4%;gap:8px;background:#f5f3ff;font-size:14px;color:#453994}
+#communityLayer button{font-size:14px;padding:9px 12px}
+#communityLayer iframe{flex:1;width:100%;border:0;min-height:0}
+#communityWait{margin:0;padding:14px 4%;font-size:14px}
+@media(max-width:480px){.bar .brand{font-size:17px}.bar .brand svg{width:26px}}
+</style>
+<section id="communityLayer" hidden role="dialog" aria-modal="true" aria-label="博士交流社区">
+<div><button id="communityClose" class="soft">← 返回项目库</button><b>博士交流社区</b></div>
+<p id="communityWait" role="status">正在连接社区…</p>
+<iframe title="PhDSteps 注册、登录与论坛" referrerpolicy="no-referrer"></iframe>
+</section>
+<script>
+(()=>{
+ const layer=document.getElementById('communityLayer'), frame=layer.querySelector('iframe'), status=document.getElementById('communityWait'), open=document.getElementById('communityOpen'),close=document.getElementById('communityClose')
+ const origin='https://phdsteps-community.pages.dev'
+ let timer
+ function load(){
+  clearTimeout(timer)
+  status.hidden=false;status.textContent='正在连接社区…'
+  frame.src=origin+'/'
+  timer=setTimeout(()=>{status.textContent='社区连接较慢，项目库仍可使用。';const retry=document.createElement('button');retry.textContent='重新连接';retry.onclick=load;status.append(retry)},15000)
+ }
+ window.addEventListener('message',e=>{
+ if(e.source===frame.contentWindow&&e.origin===origin&&e.data==='phdsteps-ready'){clearTimeout(timer);status.hidden=true}
+ })
+ function show(){
+ layer.hidden=false;document.body.style.overflow='hidden';close.focus()
+ if(!frame.hasAttribute('src'))load()
+ }
+ function hide(){layer.hidden=true;document.body.style.overflow='';open.focus()}
+ open.onclick=show;close.onclick=hide
+ window.addEventListener('keydown',e=>{if(e.key==='Escape'&&!layer.hidden)hide()})
+ if(window.__initialCommunity)show()
+})()
 </script></html>
